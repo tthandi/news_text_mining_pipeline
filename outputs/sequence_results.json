@@ -1,0 +1,90 @@
+[
+  {
+    "include_stopwords": true,
+    "activation": "tanh",
+    "train_sequences": 12000,
+    "test_sequences": 3000,
+    "loss": 4.554639153835526,
+    "top1_accuracy": 0.13433333333333333,
+    "top5_accuracy": 0.30933333333333335,
+    "longest_doc_context": [
+      "long",
+      "story",
+      "short"
+    ],
+    "predicted_words": [
+      "to",
+      "the"
+    ],
+    "actual_words": [
+      "last",
+      "night"
+    ]
+  },
+  {
+    "include_stopwords": true,
+    "activation": "relu",
+    "train_sequences": 12000,
+    "test_sequences": 3000,
+    "loss": 4.573623134948796,
+    "top1_accuracy": 0.13766666666666666,
+    "top5_accuracy": 0.31833333333333336,
+    "longest_doc_context": [
+      "long",
+      "story",
+      "short"
+    ],
+    "predicted_words": [
+      "the",
+      "the"
+    ],
+    "actual_words": [
+      "last",
+      "night"
+    ]
+  },
+  {
+    "include_stopwords": false,
+    "activation": "tanh",
+    "train_sequences": 12000,
+    "test_sequences": 3000,
+    "loss": 5.208996589067729,
+    "top1_accuracy": 0.030666666666666665,
+    "top5_accuracy": 0.11366666666666667,
+    "longest_doc_context": [
+      "long",
+      "story",
+      "short"
+    ],
+    "predicted_words": [
+      "tuesday",
+      "tuesday"
+    ],
+    "actual_words": [
+      "last",
+      "night"
+    ]
+  },
+  {
+    "include_stopwords": false,
+    "activation": "relu",
+    "train_sequences": 12000,
+    "test_sequences": 3000,
+    "loss": 5.184046316715341,
+    "top1_accuracy": 0.031,
+    "top5_accuracy": 0.12633333333333333,
+    "longest_doc_context": [
+      "long",
+      "story",
+      "short"
+    ],
+    "predicted_words": [
+      "tuesday",
+      "tuesday"
+    ],
+    "actual_words": [
+      "last",
+      "night"
+    ]
+  }
+]

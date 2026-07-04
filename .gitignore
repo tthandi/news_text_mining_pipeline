@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large generated artifacts
+outputs/mapreduce_mapped.tsv
+outputs/mapreduce_word_counts.txt
+
+# Optional local notes
+*.log
